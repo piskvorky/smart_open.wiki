@@ -37,5 +37,6 @@
    git tag -a ${RELEASE} -m "${RELEASE}"
    git push --tags origin master
    ```
+9. Update [release page](https://github.com/RaRe-Technologies/smart_open/releases/), publish it
 
   
