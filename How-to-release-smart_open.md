@@ -38,5 +38,10 @@
    git push --tags origin master
    ```
 9. Update [release page](https://github.com/RaRe-Technologies/smart_open/releases/), publish it
-
-  
+10.Upload new version on PyPI
+   ```bash
+   mkvirtualenv pbl
+   pip install twine
+   python setup.py sdist
+   twine upload dist/*
+   ```
