@@ -1,7 +1,7 @@
 **Release guide**
 --------------
 
-1. Check than latest commit from https://github.com/RaRe-Technologies/smart_open/commits/master passed all CI
+1. Check than [latest commit](https://github.com/RaRe-Technologies/smart_open/commits/master) passed all CI
 2. Update your smart_open local repo
    ```sh
    git checkout master
@@ -30,6 +30,12 @@
    git add CHANGELOG.md
    git commit -m "update changelog to ${RELEASE}"
    ```
-
+8. Push all changes with tag
+   ```bash
+   git checkout master
+   git merge --no-ff release-${RELEASE}
+   git tag -a ${RELEASE} -m "${RELEASE}"
+   git push --tags origin master
+   ```
 
   
